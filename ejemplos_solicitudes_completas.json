@@ -1,0 +1,98 @@
+{
+  "solicitud_aprobada_excelente": {
+    "solicitante": {
+      "nombre": "María García López",
+      "email": "maria.garcia@email.com",
+      "telefono": "+34 612345678"
+    },
+    "cuestionario": {
+      "tipo_vivienda": "Casa propia",
+      "permiso_arriendo": true,
+      "tiene_patio": true,
+      "hay_ninos": false,
+      "tuvo_mascotas": true,
+      "vacunas_ok": true,
+      "esterilizados_previos": true,
+      "horas_solo": "Menos de 4",
+      "lugar_noche": "Dentro de casa",
+      "respuesta_veterinario": "Lo llevo al veterinario inmediatamente",
+      "respuesta_mudanza": "Me llevo al animal conmigo",
+      "acepta_esterilizar": true,
+      "acepta_seguimiento": true,
+      "motivacion": "Rescatar un animal",
+      "compromiso_tiempo": "Toda su vida"
+    }
+  },
+  "solicitud_aprobada_buena": {
+    "solicitante": {
+      "nombre": "Carlos Rodríguez Pérez",
+      "email": "carlos.rodriguez@email.com",
+      "telefono": "+34 698765432"
+    },
+    "cuestionario": {
+      "tipo_vivienda": "Casa alquilada",
+      "permiso_arriendo": true,
+      "tiene_patio": true,
+      "hay_ninos": true,
+      "tuvo_mascotas": true,
+      "vacunas_ok": true,
+      "esterilizados_previos": false,
+      "horas_solo": "Entre 4 y 8",
+      "lugar_noche": "Dentro de casa",
+      "respuesta_veterinario": "Lo llevo al veterinario inmediatamente",
+      "respuesta_mudanza": "Me llevo al animal conmigo",
+      "acepta_esterilizar": true,
+      "acepta_seguimiento": true,
+      "motivacion": "Compañía",
+      "compromiso_tiempo": "Toda su vida"
+    }
+  },
+  "solicitud_posible": {
+    "solicitante": {
+      "nombre": "Ana Martínez Sánchez",
+      "email": "ana.martinez@email.com",
+      "telefono": "+34 645123789"
+    },
+    "cuestionario": {
+      "tipo_vivienda": "Apartamento alquilado",
+      "permiso_arriendo": true,
+      "tiene_patio": false,
+      "hay_ninos": false,
+      "tuvo_mascotas": false,
+      "vacunas_ok": false,
+      "esterilizados_previos": false,
+      "horas_solo": "Entre 4 y 8",
+      "lugar_noche": "Dentro de casa",
+      "respuesta_veterinario": "Lo llevo al veterinario inmediatamente",
+      "respuesta_mudanza": "Me llevo al animal conmigo",
+      "acepta_esterilizar": true,
+      "acepta_seguimiento": true,
+      "motivacion": "Compañía",
+      "compromiso_tiempo": "Varios años mientras esté en este apartamento"
+    }
+  },
+  "solicitud_rechazada": {
+    "solicitante": {
+      "nombre": "Pedro López Fernández",
+      "email": "pedro.lopez@email.com",
+      "telefono": "+34 634567890"
+    },
+    "cuestionario": {
+      "tipo_vivienda": "Casa propia",
+      "permiso_arriendo": true,
+      "tiene_patio": true,
+      "hay_ninos": false,
+      "tuvo_mascotas": true,
+      "vacunas_ok": true,
+      "esterilizados_previos": true,
+      "horas_solo": "Menos de 4",
+      "lugar_noche": "Dentro de casa",
+      "respuesta_veterinario": "Lo llevo al veterinario inmediatamente",
+      "respuesta_mudanza": "Me llevo al animal conmigo",
+      "acepta_esterilizar": false,
+      "acepta_seguimiento": true,
+      "motivacion": "Compañía",
+      "compromiso_tiempo": "Toda su vida"
+    }
+  }
+}

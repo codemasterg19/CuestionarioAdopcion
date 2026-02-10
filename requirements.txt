@@ -1,0 +1,12 @@
+# Dependencias principales
+fastapi==0.128.1
+uvicorn[standard]==0.40.0
+pydantic==2.12.5
+
+# LangChain y Ollama
+langchain==1.2.8
+langchain-core==1.2.9
+langchain-ollama==1.0.1
+
+# Utilidades
+python-dotenv==1.2.1

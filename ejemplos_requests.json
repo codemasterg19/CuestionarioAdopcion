@@ -1,0 +1,23 @@
+{
+  "ejemplo_aprobado": {
+    "tiene_jardin": "Sí, tengo un jardín de 60m2 con césped y zona techada",
+    "experiencia_previa": "Sí, he tenido 3 perros a lo largo de mi vida. Mi último perro falleció hace 6 meses y conocía muy bien sus necesidades.",
+    "horas_solo": "Trabajo desde casa, así que el animal estaría solo máximo 2-3 horas cuando salgo a hacer compras",
+    "razon_adopcion": "Quiero darle un hogar a un perro que lo necesite. Tengo el tiempo, espacio y amor para cuidarlo bien. Me encantaría rescatar a un animal abandonado.",
+    "otros_detalles": "Tengo presupuesto mensual de €150 para gastos veterinarios y alimentación. Mis vecinos también tienen perros."
+  },
+  "ejemplo_rechazado": {
+    "tiene_jardin": "No, vivo en un departamento pequeño sin balcón",
+    "experiencia_previa": "No, nunca he tenido mascotas",
+    "horas_solo": "Trabajo 10 horas fuera de casa más traslados",
+    "razon_adopcion": "Para que cuide la casa",
+    "otros_detalles": ""
+  },
+  "ejemplo_intermedio": {
+    "tiene_jardin": "No tengo jardín pero vivo cerca de un parque grande",
+    "experiencia_previa": "Tuve un gato hace varios años",
+    "horas_solo": "6-7 horas, jornada laboral normal",
+    "razon_adopcion": "Para compañía y porque me gustan los animales",
+    "otros_detalles": "Puedo pasear al perro 2 veces al día"
+  }
+}

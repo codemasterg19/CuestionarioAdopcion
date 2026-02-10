@@ -1,0 +1,11 @@
+# Dependencias para deployment en cloud (Render, Railway, etc.)
+# 100% GRATIS - Sin APIs externas ni IA
+
+# Framework web
+fastapi==0.128.1
+uvicorn[standard]==0.40.0
+pydantic==2.12.5
+pydantic[email]==2.12.5
+
+# Utilidades
+python-dotenv==1.2.1
